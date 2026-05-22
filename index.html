@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to Café Elixir, a premium specialty coffee shop. Experience our small-batch roasts, hand-crafted drinks, and cozy atmosphere.">
+  <title>Café Elixir | Specialty Coffee Shop & Roasters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- --- Header / Navigation --- -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="header-logo">
+        <span>Café</span> Elixir
+      </a>
+      
+      <nav class="nav-links" id="main-nav">
+        <a href="index.html" class="active" id="nav-home">Home</a>
+        <a href="products.html" id="nav-products">Products</a>
+        <a href="about.html" id="nav-about">About Us</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <!-- Cart Icon Trigger -->
+        <button class="cart-trigger" id="cart-btn" aria-label="Open Cart">
+          <svg class="cart-icon-svg" viewBox="0 0 24 24">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4H6z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 01-8 0" />
+          </svg>
+          <span class="cart-badge" id="cart-badge-count">0</span>
+        </button>
+        
+        <!-- Mobile hamburger toggle -->
+        <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- Hero Section --- -->
+  <section class="hero" id="hero-section">
+    <div class="hero-content">
+      <span class="hero-tagline">Experience Specialty Coffee</span>
+      <h1 class="hero-title">Sip the Elixir of Life</h1>
+      <p class="hero-desc">Every cup of Café Elixir is a masterclass in sourcing, roasting, and precision brewing. We bring the world's most exquisite single-origin beans straight to your palate.</p>
+      <div class="hero-actions">
+        <a href="products.html" class="btn btn-primary" id="hero-cta-menu">Explore Our Menu</a>
+        <a href="about.html" class="btn btn-secondary" id="hero-cta-story">Our Story</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Features / Values Section --- -->
+  <section class="section-padding" id="philosophy-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Our Philosophy</span>
+        <h2 class="section-title">The Seed-to-Cup Journey</h2>
+      </div>
+      
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card glass-panel" id="feature-sourcing">
+          <div class="feature-icon">
+            <svg class="feature-icon-svg" viewBox="0 0 24 24">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+          <h3 class="feature-title">Ethical Sourcing</h3>
+          <p class="feature-desc">We trade directly with single-family farms in Colombia, Ethiopia, and Sumatra, guaranteeing sustainable wages and top-tier micro-lot selections.</p>
+        </div>
+        
+        <!-- Feature 2 -->
+        <div class="feature-card glass-panel" id="feature-roasting">
+          <div class="feature-icon">
+            <svg class="feature-icon-svg" viewBox="0 0 24 24">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" />
+            </svg>
+          </div>
+          <h3 class="feature-title">Small-Batch Roasting</h3>
+          <p class="feature-desc">Roasting daily in our open lab. We tailor temperature profiles to unlock each bean's natural notes of fruit, chocolate, and floral brightness.</p>
+        </div>
+        
+        <!-- Feature 3 -->
+        <div class="feature-card glass-panel" id="feature-crafting">
+          <div class="feature-icon">
+            <svg class="feature-icon-svg" viewBox="0 0 24 24">
+              <path d="M12 2a10 10 0 00-7.75 16.3l1.25-1.25A8.25 8.25 0 1112 20.25a8.25 8.25 0 01-5-1.7l-1.25 1.25A10 10 0 1012 2z" />
+            </svg>
+          </div>
+          <h3 class="feature-title">Artisanal Craft</h3>
+          <p class="feature-desc">Equipped with custom La Marzocco espresso machines and Hario V60 drippers, our certified baristas treat coffee brewing as a culinary art form.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Promo Banner Section --- -->
+  <section class="promo-banner" id="promo-section">
+    <div class="container">
+      <div class="promo-content">
+        <h2 class="promo-title">Roasted Fresh, Poured Daily</h2>
+        <p class="promo-desc">Visit us this week and try our award-winning Geisha Pour Over, featuring sweet notes of jasmine, bergamot, and a silky tea-like finish.</p>
+        <a href="products.html" class="btn btn-primary" id="promo-cta">View Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Coffee Finder / Recommendation Engine --- -->
+  <section class="section-padding finder-section" id="coffee-finder-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Struggling to Choose?</span>
+        <h2 class="section-title">Interactive Coffee Finder</h2>
+      </div>
+      
+      <div class="finder-wrapper glass-panel">
+        <!-- Step 1 -->
+        <div class="finder-step">
+          <span class="finder-step-title">Step 1: Choose Your Temperature</span>
+          <div class="finder-options">
+            <button class="finder-option-btn" data-step="temp" data-value="hot">Hot & Cozy</button>
+            <button class="finder-option-btn" data-step="temp" data-value="cold">Chilled & Refreshing</button>
+          </div>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="finder-step">
+          <span class="finder-step-title">Step 2: Choose Your Flavor Profile</span>
+          <div class="finder-options">
+            <button class="finder-option-btn" data-step="taste" data-value="bold">Bold & Intense</button>
+            <button class="finder-option-btn" data-step="taste" data-value="sweet">Sweet & Silky</button>
+          </div>
+        </div>
+        
+        <div class="finder-actions">
+          <button class="btn btn-primary find-my-coffee-btn" id="find-coffee-action">Find My Perfect Brew</button>
+        </div>
+        
+        <!-- Recommendation Result Panel -->
+        <div class="finder-result" id="finder-result-panel">
+          <span class="section-subtitle" style="margin-bottom: 0.5rem;">Your Perfect Match Is:</span>
+          <h3 class="finder-result-title">Latte Art</h3>
+          <p class="finder-result-desc">Short description of the coffee recommendation</p>
+          <div class="finder-result-action">
+            <!-- JavaScript inserts add-to-cart button here -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Testimonials Section --- -->
+  <section class="section-padding" id="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Reviews</span>
+        <h2 class="section-title">What Our Guests Say</h2>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card glass-panel" style="padding: 2.5rem; text-align: left;">
+          <p class="italic" style="margin-bottom: 1.5rem;">"Café Elixir is a game changer. Their Nitro Cold Brew is the smoothest I’ve ever tasted. The minimalist dark vibe makes it the perfect place to focus."</p>
+          <h4 style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600;">— Alexander V.</h4>
+          <span style="font-size: 0.8rem; color: var(--accent-gold); font-weight: 500;">Specialty Coffee Aficionado</span>
+        </div>
+        
+        <div class="feature-card glass-panel" style="padding: 2.5rem; text-align: left;">
+          <p class="italic" style="margin-bottom: 1.5rem;">"I ordered a pour-over and the barista explained the origin and flavor profiles like a sommelier. You can feel the craftsmanship in every sip."</p>
+          <h4 style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600;">— Elena R.</h4>
+          <span style="font-size: 0.8rem; color: var(--accent-gold); font-weight: 500;">Local Food Critic</span>
+        </div>
+        
+        <div class="feature-card glass-panel" style="padding: 2.5rem; text-align: left;">
+          <p class="italic" style="margin-bottom: 1.5rem;">"Their croissants are insanely flaky, and the vanilla lavender latte is out of this world. Highly recommend taking a look at their beans to-go!"</p>
+          <h4 style="font-family: var(--font-serif); font-size: 1.1rem; font-weight: 600;">— Marcus K.</h4>
+          <span style="font-size: 0.8rem; color: var(--accent-gold); font-weight: 500;">Regular Customer</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Footer --- -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container footer-grid">
+      <!-- Col 1 -->
+      <div class="footer-about">
+        <h3 class="footer-logo"><span>Café</span> Elixir</h3>
+        <p>A sophisticated specialty coffee sanctuary dedicated to the exploration of single-origin beans and artisanal roasting techniques.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="Facebook">
+            <svg class="social-icon-svg" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg class="social-icon-svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter">
+            <svg class="social-icon-svg" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Col 2 -->
+      <div class="footer-nav">
+        <h4 class="footer-heading">Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Our Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="about.html#contact-form">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <!-- Col 3 -->
+      <div class="footer-hours">
+        <h4 class="footer-heading">Opening Hours</h4>
+        <ul class="footer-hours-list">
+          <li><span>Mon - Fri</span> <span>7:00 AM - 7:00 PM</span></li>
+          <li><span>Saturday</span> <span>8:00 AM - 8:00 PM</span></li>
+          <li><span>Sunday</span> <span>8:00 AM - 6:00 PM</span></li>
+        </ul>
+      </div>
+      
+      <!-- Col 4 -->
+      <div class="footer-newsletter">
+        <h4 class="footer-heading">Newsletter</h4>
+        <p>Subscribe to receive exclusive coffee recipes, cupping invites, and retail discount alerts.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!'); this.reset();">
+          <input type="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Email for Newsletter">
+          <button class="newsletter-btn" type="submit" aria-label="Subscribe">
+            <svg class="newsletter-btn-svg" viewBox="0 0 24 24">
+              <path d="M22 2L11 13" />
+              <path d="M22 2l-7 20-4-9-9-4 20-7z" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Café Elixir. All rights reserved. Created for premium specialty coffee lovers.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --- Simulated Shopping Cart Drawer --- -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h2>Your Order</h2>
+      <button class="cart-close" id="cart-close-btn" aria-label="Close Cart">&times;</button>
+    </div>
+    
+    <!-- Cart items will be dynamically generated by JS -->
+    <div class="cart-items" id="cart-items-list">
+      <p class="cart-empty-message">Your cart is empty.</p>
+    </div>
+    
+    <div class="cart-footer">
+      <div class="cart-summary-row">
+        <span>Estimated Subtotal</span>
+        <span class="text-gold" id="cart-total-value">$0.00</span>
+      </div>
+      <button class="btn btn-primary cart-checkout-btn" id="checkout-action" disabled>Place Pick-up Order</button>
+    </div>
+  </div>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
