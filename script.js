@@ -321,28 +321,28 @@ function initCoffeeFinder() {
         name: 'The Elixir Espresso',
         price: 3.50,
         img: 'assets/products_featured.png', // Fallback to main product asset
-        desc: 'Our signature dark roast. Intense, complex, with double-ristretto depth and subtle notes of hazelnut and raw dark chocolate.'
+        desc: 'A signature dark roast is presented. Intense, complex flavors are delivered with double-ristretto depth, and subtle notes of hazelnut and raw dark chocolate are highlighted.'
       };
     } else if (selections.temp === 'hot' && selections.taste === 'sweet') {
       recommendation = {
         name: 'Vanilla Velvet Latte',
         price: 4.75,
         img: 'assets/products_featured.png',
-        desc: 'Silky microfoam over double espresso, infused with homemade premium Madagascar vanilla syrup and warm cinnamon garnish.'
+        desc: 'Silky microfoam is poured over a double shot of espresso, which is infused with homemade premium Madagascar vanilla syrup and finished with a warm cinnamon garnish.'
       };
     } else if (selections.temp === 'cold' && selections.taste === 'bold') {
       recommendation = {
         name: 'Nitrogen Cascade Cold Brew',
         price: 4.50,
         img: 'assets/products_featured.png',
-        desc: 'Steeped for 20 hours and served cold on nitrogen tap. Creamy mouthfeel with zero sugar and hints of molasses.'
+        desc: 'A cold brew is steeped for 20 hours and served cold from a nitrogen tap. A creamy mouthfeel is created with zero sugar, and hints of molasses are featured.'
       };
     } else if (selections.temp === 'cold' && selections.taste === 'sweet') {
       recommendation = {
         name: 'Salted Caramel Cold Foam',
         price: 5.25,
         img: 'assets/products_featured.png',
-        desc: 'Slow-steeped cold brew topped with aerated sweet cream cold foam and artisanal salted caramel drizzle.'
+        desc: 'Slow-steeped cold brew is topped with aerated sweet cream cold foam and artisanal salted caramel drizzle.'
       };
     }
 
